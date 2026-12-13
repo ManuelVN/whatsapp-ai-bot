@@ -1,11 +1,11 @@
-# WhatsApp AI Assistant (Evolution API + n8n + Google Gemini)
+# WhatsApp AI Assistant (Evolution API + n8n + LLM)
 
-Asistente de WhatsApp autohospedado en Linux con Docker, integrando **Evolution API**, **n8n** y **Google Gemini**.
+Asistente de WhatsApp autohospedado en Linux con Docker, integrando **Evolution API**, **n8n** y un modelo de lenguaje (LLM).
 
 ## Arquitectura
 - **Docker / Docker Compose**: ejecución y reinicio automático de contenedores.
 - **Evolution API**: conexión de instancia WhatsApp y envío de eventos por webhook (`MESSAGES_UPSERT`).
-- **n8n**: recepción por webhook, filtro de mensajes propios (`fromMe`), agente con **Google Gemini Chat Model** y envío de respuesta vía HTTP a Evolution API.
+- **n8n**: recepción por webhook, filtro de mensajes propios (`fromMe`), agente de IA y envío de respuesta vía HTTP a Evolution API.
 - **PostgreSQL**: base de datos para n8n.
 
 ## Puesta en marcha segura
