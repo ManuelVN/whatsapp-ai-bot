@@ -1,0 +1,22 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+*credentials*
+
+# Datos locales, volúmenes y respaldos
+*.sqlite
+*.db
+data/
+postgres-data/
+n8n-data/
+logs/
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
